@@ -1,4 +1,4 @@
-package com.esug_attendance.esug.Model;
+package com.esug_attendance.esug.Entity;
 
 public enum Role {
     ADMIN,
