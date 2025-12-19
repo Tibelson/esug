@@ -1,7 +1,11 @@
 package com.esug_attendance.esug.Entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 
+@Getter
+@Setter
 @Entity
 @Table(name="users")
 public class User {
@@ -18,10 +22,6 @@ public class User {
 
     @Enumerated(EnumType.STRING)
     private Role role;
-
-
-
-
 
 
 
